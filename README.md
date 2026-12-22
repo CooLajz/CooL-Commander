@@ -29,7 +29,7 @@ Vlevo otevřete složku s projektem, vpravo vyberte fotografie. Klávesou **F3**
 
 | Synchronizace složek | Přejmenování fotografií |
 | --- | --- |
-| [![Porovnání projektu a zálohy se směry kopírování](images/cs-sync-light.png)](images/cs-sync-light.png) | [![Náhled čtyř nových názvů s pořadovými čísly](images/cs-rename-light.png)](images/cs-rename-light.png) |
+| [![Porovnání projektu a zálohy se směry kopírování](images/cs-sync-light.png)](images/cs-sync-light.png)<br>[Zobrazit tmavý režim](images/cs-sync-dark.png) | [![Náhled čtyř nových názvů s pořadovými čísly](images/cs-rename-light.png)](images/cs-rename-light.png) |
 | Šipky ukazují, kterým směrem se soubory zkopírují. Před potvrzením můžete směr změnit nebo soubor vynechat. | Přidejte celé sérii předponu a pořadová čísla. Původní i nové názvy uvidíte vedle sebe ještě před přejmenováním. |
 
 ### Další funkce

@@ -29,7 +29,7 @@ Open a project on the left and select photos on the right. Press **F3** to view 
 
 | Synchronize folders | Rename photos |
 | --- | --- |
-| [![Project and backup folders with copy directions](images/en-sync-light.png)](images/en-sync-light.png) | [![Preview of four numbered filenames](images/en-rename-light.png)](images/en-rename-light.png) |
+| [![Project and backup folders with copy directions](images/en-sync-light.png)](images/en-sync-light.png)<br>[View in dark mode](images/en-sync-dark.png) | [![Preview of four numbered filenames](images/en-rename-light.png)](images/en-rename-light.png) |
 | Arrows show which way each file will be copied. Reverse the direction or skip a file before you confirm. | Add a prefix and sequence numbers to a whole series. Check the original and new names side by side before renaming. |
 
 ### More features
