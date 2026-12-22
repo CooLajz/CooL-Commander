@@ -1,0 +1,48 @@
+name: Nahlásit chybu
+description: Popište problém s aplikací CooL Commander pro macOS.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nejdříve prosím [prohledejte hlášení](https://github.com/CooLajz/CooL-Commander/issues?q=is%3Aissue). Do názvu stručně napište, při které akci problém nastal a co se stalo.
+
+        **Hlášení je veřejné.** Odstraňte hesla, tokeny, adresy serverů a osobní údaje i ze snímků obrazovky. Bezpečnostní problémy oznamte soukromě na [coolajz@coolajz.cz](mailto:coolajz@coolajz.cz).
+  - type: input
+    id: app-version
+    attributes:
+      label: Verze CooL Commanderu
+      description: Najdete ji v okně O aplikaci. Pokud znáte číslo sestavení, připojte ho.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Verze macOS
+      description: Vyberte v nabídce Apple položku O tomto Macu.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Co problému předcházelo?
+      description: Popište postup, pokud ho znáte. Pokud hrozí ztráta dat, akci neopakujte.
+      placeholder: |
+        1. V levém panelu jsem otevřel složku na síťovém disku SMB.
+        2. Vybral jsem dva soubory a stiskl F5.
+        3. Potvrdil jsem kopírování na Mac.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Co se stalo?
+      description: Uveďte, zda se problém opakuje. Můžete připojit přesné znění chyby nebo upravený snímek obrazovky.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Jaký výsledek jste očekávali?
+    validations:
+      required: true

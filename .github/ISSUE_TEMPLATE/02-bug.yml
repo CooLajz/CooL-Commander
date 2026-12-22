@@ -1,0 +1,48 @@
+name: Report a bug
+description: Describe a problem with CooL Commander for macOS.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [search existing issues](https://github.com/CooLajz/CooL-Commander/issues?q=is%3Aissue) first. Use the title to summarize the action and what went wrong.
+
+        **This report is public.** Remove passwords, tokens, server addresses and personal details, including those in screenshots. Report security issues privately to [coolajz@coolajz.cz](mailto:coolajz@coolajz.cz).
+  - type: input
+    id: app-version
+    attributes:
+      label: CooL Commander version
+      description: Check the About window. Include the build number if available.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: Choose About This Mac from the Apple menu.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What led to the problem?
+      description: List the steps if you know them. Do not repeat an action that could cause data loss.
+      placeholder: |
+        1. I opened an SMB share in the left pane.
+        2. I selected two files and pressed F5.
+        3. I confirmed the copy to my Mac.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Tell us how often this happens. You can include the exact error message or a redacted screenshot.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
