@@ -8,6 +8,7 @@
 </p>
 <p align="center">
   <strong><a href="https://github.com/CooLajz/CooL-Commander/issues/new?template=01-chyba.yml">Nahlásit chybu</a></strong> ·
+  <strong><a href="https://github.com/CooLajz/CooL-Commander/issues/new?template=03-dotaz-napad.yml">Dotaz, nápad nebo připomínka</a></strong> ·
   <a href="https://github.com/CooLajz/CooL-Commander/issues">Přehled hlášení</a> ·
   <a href="https://commander.coolajz.cz/">Web aplikace</a> ·
   <a href="README.en.md">English</a>

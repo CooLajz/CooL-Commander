@@ -1,0 +1,27 @@
+name: Dotaz, nápad nebo připomínka
+description: Zeptejte se na používání CooL Commanderu nebo navrhněte vylepšení.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Příspěvek bude veřejný.** Neuvádějte osobní údaje, hesla ani adresy serverů. Zkontrolujte také případné snímky obrazovky.
+
+        Pokud něco nefunguje, použijte [formulář pro hlášení chyby](https://github.com/CooLajz/CooL-Commander/issues/new?template=01-chyba.yml).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Typ příspěvku
+      options:
+        - Dotaz
+        - Nápad na vylepšení
+        - Připomínka
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Co nám chcete napsat?
+      description: Popište, co chcete v aplikaci udělat. Pokud navrhujete změnu, uveďte, v čem by Vám pomohla.
+      placeholder: Jak mohu při synchronizaci vynechat určité typy souborů?
+    validations:
+      required: true
