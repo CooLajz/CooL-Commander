@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="80" viewBox="0 0 328 80" role="img" aria-labelledby="title">
+  <title id="title">Download CooL Commander for macOS from commander.coolajz.cz</title>
+  <rect width="328" height="80" rx="15" fill="#0969da"/>
+  <path d="M47 24v21m-10-10 10 10 10-10M31 46v6a4 4 0 0 0 4 4h24a4 4 0 0 0 4-4v-6"
+        stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" fill="#fff">
+    <text x="84" y="37" font-size="21" font-weight="700">Download for macOS</text>
+    <text x="85" y="59" font-size="15">commander.coolajz.cz</text>
+  </g>
+</svg>

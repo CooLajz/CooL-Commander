@@ -3,45 +3,47 @@
 </p>
 <h1 align="center">CooL Commander</h1>
 <p align="center">
-  Dvoupanelový správce souborů pro macOS<br>
-  macOS 14 Sonoma a novější · Apple Silicon (M1 a novější)
+  <a href="https://commander.coolajz.cz/en/"><img src="images/download-en.svg" width="328" alt="Download CooL Commander for macOS from commander.coolajz.cz"></a>
 </p>
 <p align="center">
-  <strong><a href="https://github.com/CooLajz/CooL-Commander/issues/new?template=01-chyba.yml">Nahlásit chybu</a></strong> ·
-  <strong><a href="https://github.com/CooLajz/CooL-Commander/issues/new?template=03-dotaz-napad.yml">Dotaz, nápad nebo připomínka</a></strong> ·
-  <a href="https://github.com/CooLajz/CooL-Commander/issues">Přehled hlášení</a> ·
-  <a href="https://commander.coolajz.cz/">Web aplikace</a> ·
-  <a href="README.en.md">English</a>
+  A dual-pane file manager for macOS<br>
+  macOS 14 Sonoma or later · Apple Silicon (M1 or later)
+</p>
+<p align="center">
+  <strong><a href="https://github.com/CooLajz/CooL-Commander/issues/new?template=02-bug.yml">Report a bug</a></strong> ·
+  <strong><a href="https://github.com/CooLajz/CooL-Commander/issues/new?template=04-feedback.yml">Question, idea or feedback</a></strong> ·
+  <a href="https://github.com/CooLajz/CooL-Commander/issues">Browse issues</a> ·
+  <a href="README.cs.md">Česky</a>
 </p>
 
-## Hlášení chyb
+## Reporting bugs
 
-Nejdříve se podívejte, zda už někdo [stejnou chybu nenahlásil](https://github.com/CooLajz/CooL-Commander/issues?q=is%3Aissue). Pokud ano, doplňte své poznatky do komentáře. Pro každý nový problém vyplňte [samostatné hlášení](https://github.com/CooLajz/CooL-Commander/issues/new?template=01-chyba.yml). Pomůže nám verze aplikace a macOS, postup a popis toho, co se stalo.
+Please [search existing reports](https://github.com/CooLajz/CooL-Commander/issues?q=is%3Aissue) first. If you find the same problem, add a comment with your findings. Otherwise, [open a separate report](https://github.com/CooLajz/CooL-Commander/issues/new?template=02-bug.yml) for each problem. Include your app and macOS versions, the steps you took and what happened.
 
-**Hlášení jsou veřejná.** Ze snímků a chybových zpráv odstraňte osobní údaje, přístupové údaje a soukromé cesty k souborům. Bezpečnostní problémy prosím oznamte soukromě na [coolajz@coolajz.cz](mailto:coolajz@coolajz.cz).
+**Reports are public.** Remove personal details, credentials and private file paths from screenshots and error messages. Please report security issues privately to [coolajz@coolajz.cz](mailto:coolajz@coolajz.cz).
 
-## Dvě složky vedle sebe
+## Two folders side by side
 
-Vlevo otevřete složku s projektem, vpravo vyberte fotografie. Klávesou **F3** si snímek prohlédnete, **F5** ho zkopírujete do druhého panelu. V záložkách si můžete nechat otevřené další složky.
+Open a project on the left and select photos on the right. Press **F3** to view a photo or **F5** to copy it to the other pane. Keep other folders open in tabs.
 
-![Projekty v levém panelu a fotografie v pravém panelu](images/cs-main-light.png)
+![Projects in the left pane and photos in the right pane](images/en-main-light.png)
 
-### Synchronizace a hromadné přejmenování
+### Folder synchronization and batch renaming
 
-| Synchronizace složek | Přejmenování fotografií |
+| Synchronize folders | Rename photos |
 | --- | --- |
-| [![Porovnání projektu a zálohy se směry kopírování](images/cs-sync-light.png)](images/cs-sync-light.png)<br>[Zobrazit tmavý režim](images/cs-sync-dark.png) | [![Náhled čtyř nových názvů s pořadovými čísly](images/cs-rename-light.png)](images/cs-rename-light.png) |
-| Šipky ukazují, kterým směrem se soubory zkopírují. Před potvrzením můžete směr změnit nebo soubor vynechat. | Přidejte celé sérii předponu a pořadová čísla. Původní i nové názvy uvidíte vedle sebe ještě před přejmenováním. |
+| [![Project and backup folders with copy directions](images/en-sync-light.png)](images/en-sync-light.png)<br>[View in dark mode](images/en-sync-dark.png) | [![Preview of four numbered filenames](images/en-rename-light.png)](images/en-rename-light.png) |
+| Arrows show which way each file will be copied. Reverse the direction or skip a file before you confirm. | Add a prefix and sequence numbers to a whole series. Check the original and new names side by side before renaming. |
 
-### Další funkce
+### More features
 
-- **Servery a síťové disky** – Připojte se přes SFTP, FTP, FTPS, WebDAV nebo SMB. V panelu otevřete i Microsoft OneDrive.
-- **Archivy** – Procházejte ZIP, 7z, RAR a TAR jako složky. Rozbalte jen vybrané soubory nebo vytvořte archiv ZIP či 7z.
-- **Hledání** – Vyhledávejte podle názvu i obsahu a odhalte duplicitní soubory.
-- **Náhledy** – Prohlížejte si obrázky, PDF a text přímo ve druhém panelu. Přehrávejte hudbu a videa nebo pokračujte ve čtení knihy tam, kde jste skončili.
+- **Servers and network drives** – Connect via SFTP, FTP, FTPS, WebDAV or SMB. You can also open Microsoft OneDrive in a pane.
+- **Archives** – Browse ZIP, 7z, RAR and TAR files like folders. Extract selected files or create a ZIP or 7z archive.
+- **Search** – Find files by name or content and identify duplicates.
+- **Previews** – View images, PDFs and text in the opposite pane. Play music and videos or pick up a book where you left off.
 
-Ukázky zachycují vývojovou verzi. Funkce se mohou lišit podle instalovaného sestavení.
+Screenshots show a development build. Available features may vary by version.
 
-## Zdrojový kód
+## Source code
 
-Tento repozitář zatím slouží k hlášení a sledování chyb. Zdrojový kód aplikace zde plánujeme zveřejnit později.
+This repository currently hosts the public issue tracker. We plan to publish the app’s source code here later.
